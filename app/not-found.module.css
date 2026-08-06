@@ -1,0 +1,12 @@
+.title {
+  margin: 20px 0 0;
+  font-size: 24px;
+  font-weight: 500;
+  text-align: left;
+}
+
+.description {
+  margin: 16px 0;
+  font-size: 16px;
+  text-align: left;
+}
